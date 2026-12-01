@@ -305,7 +305,7 @@ ApplicationWindow {
                 wrapMode: Text.WordWrap
                 font.pixelSize: 26
                 font.weight: Font.DemiBold
-                text: win.models.state === "noEngine" ? qsTr("Flowtunes needs Omarchy's local models")
+                text: win.models.state === "noEngine" ? qsTr("Flowtunes needs SigmaOS's local models")
                     : win.models.state === "installable" ? qsTr("Flowtunes plays with %1").arg(win.models.name)
                     : win.models.state === "installing" ? qsTr("Setting up %1…").arg(win.models.name)
                     : win.models.state === "removing" ? qsTr("Removing %1…").arg(win.models.name)
@@ -317,14 +317,14 @@ ApplicationWindow {
                 wrapMode: Text.WordWrap
                 font.pixelSize: 15
                 color: win.muted
-                text: win.models.state === "noEngine" ? qsTr("Flowtunes makes its music with Omarchy's local AI models, which aren't installed.")
+                text: win.models.state === "noEngine" ? qsTr("Flowtunes makes its music with SigmaOS's local AI models, which aren't installed.")
                     : win.models.state === "installable" && win.models.diskGib > 0 && win.models.needGib > 0
                         ? qsTr("The model makes every tune on this machine. It's a %1 GB download, once, and it needs %2 GB of memory while it plays.")
                             .arg(win.gb(win.models.diskGib, translator.language)).arg(win.gb(win.models.needGib, translator.language))
                     : win.models.state === "installable" ? qsTr("The model makes every tune on this machine. It's a download of a few gigabytes, once.")
                     : win.models.state === "installing" ? qsTr("The music starts as soon as the model is here.")
                     : win.models.state === "removing" ? qsTr("Your tunes stay in your music folder.")
-                    : qsTr("None of Omarchy's music models runs on this hardware. New ones arrive with updates.")
+                    : qsTr("None of SigmaOS's music models runs on this hardware. New ones arrive with updates.")
             }
             ProgressBar {
                 Layout.fillWidth: true

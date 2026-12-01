@@ -268,7 +268,7 @@ QByteArray tone() {
     return ffmpeg.readAllStandardOutput();
 }
 
-// A stand-in for omarchy-models that notes what it was asked.
+// A stand-in for sigmaos-models that notes what it was asked.
 QString fakeEngine(const QString &folder) {
     const QString path = folder + "/engine";
     // The refresh every start asks for, and what the running models hold,
@@ -1079,12 +1079,12 @@ private slots:
     }
 
     void translatorSeesAFirstPick() {
-        // Before the first pick there is no ~/.config/omarchy to watch.
+        // Before the first pick there is no ~/.config/sigmaos to watch.
         QTemporaryDir dir;
         QVERIFY(write(dir.path() + "/da.json", R"({"Save": "Gem"})"));
-        Translator translator(dir.path() + "/omarchy/language", dir.path());
-        QVERIFY(QDir(dir.path()).mkpath("omarchy"));
-        QVERIFY(write(dir.path() + "/omarchy/language", "da\n"));
+        Translator translator(dir.path() + "/sigmaos/language", dir.path());
+        QVERIFY(QDir(dir.path()).mkpath("sigmaos"));
+        QVERIFY(write(dir.path() + "/sigmaos/language", "da\n"));
         QTRY_COMPARE(translator.translate("Main", "Save"), QString("Gem"));
     }
 
