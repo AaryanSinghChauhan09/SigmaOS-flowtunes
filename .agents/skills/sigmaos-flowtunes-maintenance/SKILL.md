@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flowtunes-maintenance
-description: Maintain SigmaOS-flowtunes (sigmaos): Maintain SigmaOS-flowtunes implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-flowtunes (sigmaos): Maintain SigmaOS-flowtunes implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-flowtunes Maintenance & Parity Skill
