@@ -1,6 +1,6 @@
 # SigmaOS-flowtunes
 
-SigmaOS -flowtunes component.
+> Forked from SigmaOS/flowtunes (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
