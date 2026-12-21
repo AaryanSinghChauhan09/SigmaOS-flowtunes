@@ -3,7 +3,7 @@ name = "sigmaos-flowtunes"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Local-model generative music â endless genre mixes rendered on-device"
+description = "Local-model generative music — endless genre mixes rendered on-device"
 [[bin]]
 name = "sigmaos-flowtunes"
 path = "src/main.rs"
