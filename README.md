@@ -1,6 +1,6 @@
 # SigmaOS-flowtunes
 
-- **Description:** SigmaOS-flowtunes — Creative component for SigmaOS.
+- **Description:** Local-model generative music — endless genre mixes rendered on-device
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC

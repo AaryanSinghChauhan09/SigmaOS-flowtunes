@@ -1,6 +1,6 @@
 [component]
 name = "flowtunes"
-description = "SigmaOS-flowtunes — Creative component for SigmaOS."
+description = "Local-model generative music — endless genre mixes rendered on-device"
 id = "sigmaos-flowtunes"
 kind = "component"
 license = "GPL-3.0-or-later"
