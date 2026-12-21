@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-flowtunes` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-flowtunes` — Local-model generative music — endless genre mixes rendered on-device. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
