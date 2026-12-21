@@ -1,6 +1,6 @@
 [component]
 name = "flowtunes"
-description = "> Forked from SigmaOS/flowtunes (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-flowtunes — Creative component for SigmaOS."
 id = "sigmaos-flowtunes"
 kind = "component"
 license = "GPL-3.0-or-later"
