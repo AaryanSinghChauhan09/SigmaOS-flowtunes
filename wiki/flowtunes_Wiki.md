@@ -1,6 +1,6 @@
 # SigmaOS-flowtunes Component Wiki
 
-SigmaOS SigmaOS-flowtunes component
+Local-model generative music — endless genre mixes rendered on-device
 
 ## Overview
 
