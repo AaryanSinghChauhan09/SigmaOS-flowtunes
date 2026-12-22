@@ -6,7 +6,7 @@ Local-model generative music — endless genre mixes rendered on-device
 
 SigmaOS-flowtunes is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-flowtunes`
 
 **Depends on:** (none)
 
