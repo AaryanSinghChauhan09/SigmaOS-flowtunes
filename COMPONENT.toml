@@ -1,5 +1,5 @@
 [component]
-name = "flowtunes"
+name = "SigmaOS-flowtunes"
 description = "Local-model generative music — endless genre mixes rendered on-device"
 id = "sigmaos-flowtunes"
 kind = "component"
