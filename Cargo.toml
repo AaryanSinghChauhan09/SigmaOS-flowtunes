@@ -3,6 +3,7 @@ name = "sigmaos-flowtunes"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-flowtunes"
 description = "Local-model generative music — endless genre mixes rendered on-device"
 [[bin]]
 name = "sigmaos-flowtunes"
